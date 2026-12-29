@@ -2,4 +2,4 @@
 
 Démonstration du site Univers Échappement (dossier `site/`), mise en ligne par GitHub Pages.
 
-Photos des pièces : EHK, non contractuelles.
+Images des pièces : illustrations 3D, non contractuelles.
